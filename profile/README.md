@@ -2,7 +2,7 @@
 
 <h1 align="center">Laci</h1>
 
-<p align="center">Pengelola file Windows yang cepat, untuk orang yang bukan orang IT.<br>Tanpa akun, tanpa cloud, tanpa iklan. Kodenya terbuka.</p>
+<p align="center">Pengelola file Windows yang cepat.<br>Tanpa akun, tanpa cloud, tanpa iklan. Kodenya terbuka.</p>
 
 | Repo | Isi | Unduh |
 | --- | --- | --- |
